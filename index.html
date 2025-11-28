@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Vida+</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Clínica Vida+</h1>
+  </header>
+
+  <nav>
+    <button id="tab1-btn">Consultas</button>
+    <button id="tab2-btn">Relatórios</button>
+  </nav>
+
+  <main>
+    <section id="tab1" class="tab-content">
+      <h2>Consultas Registradas</h2>
+
+      <div class="search">
+        <label for="especialidade">Buscar por especialidade:</label>
+        <input type="text" id="especialidade" placeholder="Ex: Cardiologia">
+        <button id="buscar">Buscar</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Paciente</th>
+            <th>Telefone</th>
+            <th>Médico</th>
+            <th>Especialidade</th>
+            <th>Data</th>
+            <th>Hora</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-consultas">
+       
+        </tbody>
+      </table>
+    </section>
+
+    <section id="tab2" class="tab-content" style="display:none;">
+      <h2>Relatórios</h2>
+      <p>Total de consultas: <span id="total-consultas"></span></p>
+      <p>Total de consultas por status:</p>
+      <ul id="total-status"></ul>
+      <p>Total de consultas por especialidade:</p>
+      <ul id="total-especialidade"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
